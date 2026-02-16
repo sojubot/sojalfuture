@@ -1,0 +1,10 @@
+
+{
+  "name": "FutureFit Goal",
+  "description": "An advanced AI-powered career potential and hidden talent identification platform.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
